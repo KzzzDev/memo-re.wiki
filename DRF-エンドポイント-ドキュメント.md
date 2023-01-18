@@ -1,12 +1,10 @@
-# 【バック視点】DRF ドキュメント
-
 最終更新日：2023/01/18
 
 # エンドポイントの一覧
 
 |  | エンドポイント名 | HTML メソッド | リクエスト URL：/api/vi/ 以下 |
 | --- | --- | --- | --- |
-| ユーザ機能 | Authorization の発行<br>ユーザ登録<br>ユーザの登録情報の確認<br>ユーザの登録情報の確認<br>ユーザの登録情報の更新<br>ユーザのアカウントの削除 | POST<br>POST<br>GET（詳細）<br>PATCH<br>DELETE | `auth/jwt/create/`<br>`auth/users/`<br>`auth/users/me/`<br>`auth/users/me/`<br>`auth/users/me/` |
+| [ユーザ機能](#ユーザ機能) | Authorization の発行<br>ユーザ登録<br>ユーザの登録情報の確認<br>ユーザの登録情報の確認<br>ユーザの登録情報の更新<br>ユーザのアカウントの削除 | POST<br>POST<br>GET（詳細）<br>PATCH<br>DELETE | `auth/jwt/create/`<br>`auth/users/`<br>`auth/users/me/`<br>`auth/users/me/`<br>`auth/users/me/` |
 | フレンド機能 | フレンドリストを取得<br>フレンド申請<br>フレンド削除<br>フレンド申請中のユーザを一覧取得<br>他のユーザからのフレンド申請を一覧取得<br>フレンド申請内容の更新 | GET（一覧）<br>POST<br>DELETE<br>GET（一覧）<br>GET（一覧）<br>PATCH | `friends/list/`<br>`friends`<br>`friends/{user_to}`<br>`friends/request`<br>`friends/apply/`<br>`friends/apply/{user_from}/` |
 | ブレイン機能 | ノート一覧を取得<br>ノートを作成<br>ノートの詳細を確認<br>ノートを更新<br>ノートを削除<br>他ユーザのノート一覧を取得<br>承認済みのノート共有申請の一覧を取得<br>ノート共有の申請<br>申請中のノート共有の一覧を取得<br>フレンドからのノート共有申請の一覧を取得<br>ノート共有申請の更新<br>ノート共有申請の取消 | GET（一覧）<br>POST<br>GET（詳細）<br>PATCH<br>DELETE<br>GET（一覧）<br>GET（一覧）<br>POST<br>GET（一覧）<br>GET（一覧）<br>PATCH<br>DELETE | `brains/`<br>`brains/`<br>`brains/{id}/`<br>`brains/{id}/`<br>`brains/{id}/`<br>`brains/friends/{id}`<br>`brains/share/`<br>`brains/share/`<br>`brains/share/request/`<br>`brains/share/request/answer/`<br>`brains/share/{note}/{user_to}/`<br>`brains/share/{note}{user_to}/` |
 | 検索機能 | ユーザ検索 | GET（一覧） | `search/` |
@@ -83,9 +81,9 @@ curl -X 'POST' \
       "detail": "No active account found with the given credentials"
     }
     ```
-    
+  
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -192,7 +190,7 @@ curl -X 'POST' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -266,7 +264,7 @@ curl -X 'GET' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -371,7 +369,7 @@ curl -X 'PATCH' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -523,7 +521,7 @@ curl -X 'GET' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -635,7 +633,7 @@ curl -X 'POST' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -727,7 +725,7 @@ curl -X 'DELETE' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -820,7 +818,7 @@ curl -X 'GET' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -913,7 +911,7 @@ curl -X 'GET' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -1023,7 +1021,7 @@ curl -X 'PATCH' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -1130,7 +1128,7 @@ curl -X 'GET' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -1241,7 +1239,7 @@ curl -X 'POST' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -1333,7 +1331,7 @@ curl -X 'GET' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -1449,7 +1447,7 @@ curl -X 'PATCH' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -1519,7 +1517,7 @@ http://localhost:8000/api/v1/brains/{id}/
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -1629,7 +1627,7 @@ curl -X 'GET' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -1751,7 +1749,7 @@ curl -X 'GET' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -1866,7 +1864,7 @@ curl -X 'POST' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -1984,7 +1982,7 @@ curl -X 'GET' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -2079,7 +2077,7 @@ curl -X 'GET' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -2192,7 +2190,7 @@ curl -X 'PATCH' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -2274,7 +2272,7 @@ curl -X 'DELETE' \
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
 
@@ -2358,6 +2356,6 @@ http://localhost:8000/api/v1/search/?get={検索する文字列}&get={検索す�
     ```
     
 
-[*エンドポイントの一覧へ*](https://www.notion.so/DRF-3c466d3c90d6481287bcc09ce1f296aa)
+[*エンドポイントの一覧へ*](#エンドポイントの一覧)
 
 ---
